@@ -3,9 +3,164 @@
  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portal de Inventário e Documentação de TI</title>
  </head>
  <body>
-    
+    <header>
+        <h1 id="topo">Portal de Inventário e Documentação de TI</h1>
+        <p>Aluna: Maria Eduarda Lima da Silva</p> 
+        <p>Turma: 62-2</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#formulario">Cadastro</a></li>
+            <li><a href="#tabela">Tabela de IP</a></li>
+            <li><a href="#codigo">Códigos</a></li>
+            <li><a href="#perguntas">Ajuda</a></li>
+        </ul>
+        <p>
+            <a href="https://developer.mozilla.org/pt-BR/" target="_blank">MDN</a>
+            <a href="https://www.w3schools.com/" target="_blank">W3 Schools</a>
+        </p>
+    </nav>
+
+    <main>
+        <section id="formulario">
+            <h2>Cadastro de Ativos</h2>
+
+            <form>
+                <fieldset>
+                    <legend>Informações Técnicas</legend>
+
+                    <label for="host">Nome do Host:</label>
+                    <input type="text" id="host"></br>
+
+                    <label for="ip">IP:</label>
+                    <input type="text" id="ip" pattern="[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+"></br>
+
+                    <label for="ram">Memória RAM:</label>
+                    <input type="number" id="ram">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Sistema Operacional</legend>
+
+                    <select>
+                        <optgroup label="Windows">
+                            <option>Windows 10</option>
+                            <option>Windows 11</option>
+                        </optgroup>
+
+                        <optgroup label="Linux">
+                            <option>Ubuntu</option>
+                            <option>Debian</option>
+                        </optgroup>
+                    </select>
+                </fieldset>
+
+                <label>Fabricante:</label>
+                <input list="fabricantes">
+
+                <datalist id="fabricantes">
+                    <option value="Dell"></option>
+                    <option value="HP"></option>
+                    <option value="Cisco"></option>
+                </datalist>
+            </form>
+        </section>
+
+        <section id="tabela">
+            <h2>Planejamento de Rede</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Setor</th>
+                        <th>IP</th>
+                        <th>VLAN</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Administração</td>
+                        <td>192.168.0.1</td>
+                        <td>10</td>
+                    </tr>
+                    <tr>
+                        <td>192.168.0.2</td>
+                        <td>10</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Total de dispositivos: 2</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="codigo">
+            <h2>Scripts e Logs</h2>
+
+            <article>
+                <h3>Exemplo de Código</h3>
+                <pre><code>
+#include &lt;stdio.h&gt;
+int main() {
+    printf("Olá Mundo");
+    return 0;
+}
+                </pre></code>
+            </article>
+
+            <article>
+                <h3>Log do Sistema</h3>
+                <p>Pressione <kbd>Crtl</kbd> + <kbd>C</kbd></p>
+                <p><samp>Erro: conexão falhou</samp></p>
+            </article>
+
+            <p>
+                O protocolo <abbr title="Dynamic Host Configuration Protocol">DHCP</abbr> gerencia IPs.
+            </p>
+        </section>
+
+        <section id="perguntas">
+            <h2>Suporte</h2>
+
+            <details>
+                <summary>O que fazer quando o IP não funciona?</summary>
+                <p>Verifique o cabo e reinicie o roteador.</p>
+            </details>
+
+            <p>Uso de CPU:</p>
+            <progress value="70" max="100"></progress>
+
+            <p><mark>Atenção:</mark> IP duplicado detectado.</p>
+        </section>
+    </main>
+
+    <aside>
+        <h3>Status rápido</h3>
+        <p>Servidor online</p>
+    </aside>
+
+    <section>
+        <h2>Topologia de Rede</h2>
+
+        <figure>
+            <img src="img/Hu1b5U61799.svg" alt="Diagrama de rede" width="900px">
+            <figcaption>Estrutura da rede interna</figcaption>
+        </figure>
+    </section>
+
+    <a href="#topo">Voltar ao topo</a>
+
+    <footer> 
+        <p>© 2026</p>
+        <time datetime="2026-04-14">14 de Abril de 2026</time>
+    </footer>
  </body>
  </html>
